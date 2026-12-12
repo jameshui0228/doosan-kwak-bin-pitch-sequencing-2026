@@ -1,0 +1,48 @@
+{
+  "league_2026_pitches": 221606,
+  "league_2026_PA": 56730,
+  "league_avg_woba": 0.325,
+  "kwak_bin_2026": {
+    "games": 27,
+    "IP": 161.0,
+    "pitches": 2664,
+    "PA": 647,
+    "ERA": 2.24,
+    "FIP": 2.68,
+    "WAR": 6.59,
+    "SO": 197,
+    "BB": 39,
+    "K_pct": 30.4,
+    "BB_pct": 6.0,
+    "K_BB_pct": 24.3,
+    "RV100_overall": -1.46,
+    "SP_100IP_count": 34
+  },
+  "confounding_tests": {
+    "naive_yun_vs_yang_woba_diff": -0.048,
+    "naive_yun_vs_yang_p": 0.3134,
+    "ctrl_yun_vs_yang_woba_diff": 0.019,
+    "ctrl_yun_vs_yang_p": 0.7583,
+    "ctrl_2H_effect_woba_diff": -0.067,
+    "ctrl_2H_effect_p": 0.1708,
+    "1H_yang_vs_yun_p": 0.9555,
+    "yun_1H_vs_2H_p": 0.1259,
+    "yun_1H_vs_2H_BB_p": 0.0042
+  },
+  "sequence_tests": {
+    "kb_whiff_cb_vs_fc_p": 0.0036,
+    "kb_whiff_fc_vs_rest_p": 0.0437,
+    "kb_biphit_fc_vs_rest_p": 0.037,
+    "kb_rv100_fc_vs_rest_perm_p": 0.0057,
+    "kb_rv100_fc_mean": 2.82,
+    "kb_rv100_rest_mean": -3.02,
+    "kbo_league_cb_vs_fc_whiff_p": 0.0493
+  },
+  "sim_2027": {
+    "n_shift": 98,
+    "obs_runs_saved": 6.05,
+    "obs_era_drop": 0.34,
+    "eb_runs_saved": 2.94,
+    "eb_era_drop": 0.16
+  }
+}

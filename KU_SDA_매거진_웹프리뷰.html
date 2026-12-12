@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>곽빈의 154km/h 포심은 왜 '그 공' 뒤에서만 얻어맞을까 — KU-SDA 매거진</title>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<style>
+  :root {
+    --ink: #131836;
+    --body: #2A303D;
+    --muted: #5A6374;
+    --light: #858E9D;
+    --rule: #E4E8EF;
+    --bg: #FFFFFF;
+    --tint: #F6F8FB;
+    --navy: #131836;
+    --teal: #0E7C7B;
+    --teal-soft: #E9F6F5;
+    --crimson: #C81D25;
+    --crimson-soft: #FDF2F2;
+    --blue: #2563EB;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--body);
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+    line-height: 1.78; font-size: 16.5px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .masthead {
+    border-bottom: 1px solid var(--rule);
+    background: #FFFFFF;
+    padding: 15px 24px;
+    position: sticky; top: 0; z-index: 20;
+  }
+  .masthead-inner {
+    max-width: 840px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand {
+    font-weight: 800; font-size: 14px; letter-spacing: 0.08em;
+    color: var(--navy); text-transform: uppercase;
+  }
+  .brand span { color: var(--crimson); font-weight: 700; margin-left: 8px; letter-spacing: 0; text-transform: none; }
+  .issue-tag {
+    font-size: 12px; font-weight: 600; color: var(--muted);
+    background: var(--tint); border: 1px solid var(--rule);
+    padding: 4px 11px; border-radius: 999px;
+  }
+  article {
+    max-width: 840px; margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+  .kicker {
+    font-size: 12.5px; font-weight: 700; letter-spacing: 0.08em;
+    color: var(--crimson); text-transform: uppercase; margin-bottom: 12px;
+  }
+  h1 {
+    font-size: clamp(27px, 4.1vw, 37px);
+    line-height: 1.26; font-weight: 800; color: var(--ink);
+    letter-spacing: -0.025em; margin: 0 0 14px;
+  }
+  .deck {
+    font-size: 17.5px; line-height: 1.56; color: var(--muted);
+    font-weight: 400; margin: 0 0 24px;
+  }
+  .byline {
+    display: flex; flex-wrap: wrap; gap: 10px 22px;
+    font-size: 13px; color: var(--muted);
+    padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+    margin-bottom: 28px;
+  }
+  .byline strong { color: var(--ink); }
+  .hero { margin: 0 0 32px; }
+  .hero img {
+    width: 100%; height: auto; display: block;
+    border-radius: 8px; border: 1px solid var(--rule);
+  }
+  .hero figcaption {
+    font-size: 12.5px; color: var(--light); margin-top: 10px; line-height: 1.55;
+  }
+  .kpi-strip {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;
+    margin: 28px 0 36px;
+  }
+  .kpi-card {
+    background: var(--tint); border: 1px solid var(--rule);
+    border-top: 3px solid var(--navy); border-radius: 6px;
+    padding: 14px 14px 13px;
+  }
+  .kpi-card.teal { border-top-color: var(--teal); }
+  .kpi-card.alert { border-top-color: var(--crimson); }
+  .kpi-label { font-size: 11.5px; font-weight: 700; color: var(--muted); margin-bottom: 5px; }
+  .kpi-val { font-size: 20.5px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; line-height: 1.22; }
+  .kpi-sub { font-size: 11.5px; color: var(--muted); margin-top: 4px; line-height: 1.42; }
+  h2 {
+    font-size: 22.5px; font-weight: 800; color: var(--ink);
+    letter-spacing: -0.02em; line-height: 1.35;
+    margin: 46px 0 16px; padding-top: 20px;
+    border-top: 1px solid var(--rule);
+  }
+  h3 {
+    font-size: 17.5px; font-weight: 700; color: var(--navy);
+    margin: 28px 0 10px;
+  }
+  p { margin: 0 0 18px; }
+  ul, ol { margin: 0 0 20px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  strong { color: var(--ink); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.88em; background: var(--tint);
+    padding: 2px 6px; border-radius: 4px; color: var(--navy);
+  }
+  .callout {
+    background: var(--teal-soft); border-left: 4px solid var(--teal);
+    padding: 18px 20px; border-radius: 0 6px 6px 0; margin: 24px 0;
+  }
+  .callout.warn {
+    background: var(--crimson-soft); border-left-color: var(--crimson);
+  }
+  .callout-title {
+    font-size: 13.5px; font-weight: 800; color: var(--teal);
+    margin-bottom: 6px; letter-spacing: 0.01em;
+  }
+  .callout.warn .callout-title { color: var(--crimson); }
+  .callout p:last-child { margin-bottom: 0; }
+  figure.chart {
+    margin: 28px 0 32px; padding: 14px;
+    border: 1px solid var(--rule); border-radius: 8px; background: #FFFFFF;
+    break-inside: avoid; page-break-inside: avoid;
+  }
+  figure.chart img { width: 100%; height: auto; display: block; }
+  figure.chart figcaption {
+    font-size: 12.5px; color: var(--muted); margin-top: 10px;
+    padding-top: 10px; border-top: 1px solid var(--rule); line-height: 1.55;
+  }
+  .table-wrap { overflow-x: auto; margin: 22px 0 26px; break-inside: avoid; page-break-inside: avoid; }
+  table {
+    width: 100%; border-collapse: collapse; font-size: 13.3px;
+    border-top: 2px solid var(--navy); border-bottom: 1.5px solid var(--navy);
+  }
+  th, td {
+    padding: 9px 8px; text-align: left; border-bottom: 1px solid var(--rule);
+  }
+  th {
+    background: var(--tint); font-weight: 700; color: var(--navy); font-size: 12.3px; white-space: nowrap;
+  }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr.highlight-teal td { background: var(--teal-soft); font-weight: 700; color: var(--ink); }
+  tr.highlight-red td { background: var(--crimson-soft); font-weight: 700; color: var(--crimson); }
+  tr.highlight-blue td { background: #EFF6FF; font-weight: 700; color: var(--ink); }
+  .decision-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 24px 0 30px;
+    break-inside: avoid; page-break-inside: avoid;
+  }
+  .decision-card {
+    border: 1px solid var(--rule); border-radius: 8px; padding: 16px;
+    background: #FFFFFF;
+  }
+  .decision-badge {
+    display: inline-block; font-size: 11px; font-weight: 800;
+    color: var(--teal); background: var(--teal-soft);
+    padding: 3px 8px; border-radius: 4px; margin-bottom: 8px;
+  }
+  .decision-badge.red { color: var(--crimson); background: var(--crimson-soft); }
+  .decision-badge.navy { color: var(--navy); background: #E8ECF4; }
+  .decision-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--ink); line-height: 1.35; }
+  .decision-card p { font-size: 13.4px; line-height: 1.62; margin: 0; color: var(--body); }
+  .methodology {
+    margin-top: 40px; padding: 20px 22px;
+    background: var(--tint); border: 1px solid var(--rule); border-radius: 8px;
+    font-size: 13.5px; color: var(--muted);
+    break-inside: avoid; page-break-inside: avoid;
+  }
+  .methodology h3 { margin-top: 0; font-size: 15px; color: var(--ink); }
+  footer {
+    margin-top: 38px; padding-top: 16px; border-top: 1px solid var(--rule);
+    font-size: 12.2px; color: var(--light);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  }
+  @media (max-width: 720px) {
+    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .decision-grid { grid-template-columns: 1fr; }
+    article { padding: 28px 18px 60px; }
+  }
+  @media print {
+    @page { size: A4 portrait; margin: 14mm 13mm 15mm 13mm; }
+    html, body { font-size: 11.2px; line-height: 1.65; }
+    .masthead { position: static; padding: 8px 0 10px; border-bottom: 1.5px solid var(--navy); }
+    article { max-width: 100%; padding: 14px 0 10px; }
+    h1 { font-size: 21px; margin-bottom: 8px; }
+    .deck { font-size: 12.5px; margin-bottom: 14px; }
+    .byline { font-size: 10.2px; padding: 8px 0; margin-bottom: 14px; }
+    .hero { margin-bottom: 16px; break-inside: avoid; }
+    .hero img { max-height: 230px; object-fit: cover; object-position: center 22%; }
+    .kpi-strip { margin: 14px 0 18px; gap: 8px; break-inside: avoid; }
+    .kpi-card { padding: 9px 10px; }
+    .kpi-val { font-size: 14.5px; }
+    .kpi-label, .kpi-sub { font-size: 9.2px; }
+    h2 { font-size: 15px; margin: 22px 0 10px; padding-top: 12px; break-after: avoid; page-break-after: avoid; }
+    p { margin-bottom: 10px; }
+    figure.chart { margin: 14px 0 16px; padding: 9px; }
+    figure.chart img { max-height: 315px; width: auto; max-width: 100%; margin: 0 auto; }
+    figure.chart figcaption { font-size: 9.6px; margin-top: 6px; padding-top: 6px; }
+    table { font-size: 9.5px; }
+    th, td { padding: 5px 5px; }
+    th { font-size: 9px; }
+    .callout { padding: 11px 13px; margin: 12px 0; break-inside: avoid; }
+    .decision-grid { gap: 9px; margin: 14px 0 16px; }
+    .decision-card { padding: 10px; }
+    .decision-card h4 { font-size: 11.5px; }
+    .decision-card p { font-size: 9.8px; }
+    .methodology { margin-top: 18px; padding: 12px 14px; font-size: 9.8px; }
+    footer { margin-top: 16px; font-size: 9.5px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand">KU-SDA <span>Magazine · Baseball Analytics</span></div>
+    <div class="issue-tag">KBO 2026 · 221,606 Pitches · 3D Tracking</div>
+  </div>
+</header>
+
+<article>
+  <div class="kicker">Baseball Analytics · Pitch Sequencing · Doosan Bears</div>
+  <h1>곽빈의 154km/h 포심은 왜 '그 공' 뒤에서만 얻어맞을까</h1>
+  <p class="deck">커브 뒤엔 헛스윙 34.7%, 커터 뒤엔 피안타율 46.4% — 22만 구 3D 트래킹이 들춰낸 두산 배터리의 치명적 사인 실수</p>
+
+  <div class="byline">
+    <div><strong>작성</strong> 허창민 (KU-SDA)</div>
+    <div><strong>데이터 범위</strong> 2026 KBO 221,606구 (56,730타석) · 곽빈 27G 2,664구 (647타석)</div>
+    <div><strong>방법론</strong> 시기 교란 통제 OLS · 1차 마르코프 전이 RV/100 · 150ms 3D 터널링 · 경험적 베이즈 시뮬레이션</div>
+  </div>
+
+  <figure class="hero">
+    <img src="hero_대표사진_16x9.jpg" alt="두산 베어스 곽빈 마운드 사진">
+    <figcaption>두산 베어스 에이스 곽빈. 2026년 27경기 161이닝 ERA 2.24 · FIP 2.68 · WAR 6.59 · 197탈삼진(K-BB% 24.3%)으로 외국인 투수를 포함한 KBO 선발 주요 지표를 휩쓸었다. 사진: Wikimedia Commons (Seohae1999, CC BY-SA 3.0).</figcaption>
+  </figure>
+
+  <div class="kpi-strip">
+    <div class="kpi-card">
+      <div class="kpi-label">포수 교란 통제 (전반기 동일 시기)</div>
+      <div class="kpi-val">.283 vs .286</div>
+      <div class="kpi-sub">양의지 vs 윤준호 차이 없음 (p=0.956)<br>후반기 윤준호 .215 · BB% 4.2%</div>
+    </div>
+    <div class="kpi-card teal">
+      <div class="kpi-label">1위 황금 터널 (커터 → 체인지업)</div>
+      <div class="kpi-val">RV -4.98</div>
+      <div class="kpi-sub">150ms 터널 23.1cm → 홈 49.3cm<br>분리 배율 2.13배 (#1) · 좌타 헛스윙 46.4%</div>
+    </div>
+    <div class="kpi-card alert">
+      <div class="kpi-label">19위 함정 (커터 → 포심, 122구)</div>
+      <div class="kpi-val">RV +2.82</div>
+      <div class="kpi-sub">헛스윙 13.4% (vs 커브→포심 34.7%)<br>BIP 피안타 46.4% · 순열검정 p=0.0057</div>
+    </div>
+    <div class="kpi-card teal">
+      <div class="kpi-label">2027 볼배합 재배분 (80% · 98구)</div>
+      <div class="kpi-val">-2.94 / -6.05실점</div>
+      <div class="kpi-sub">경험적 베이즈 보수 ERA -0.16 (2.08)<br>관측치 기준 ERA -0.34 (1.90)</div>
+    </div>
+  </div>
+
+  <p>두산 베어스 투수진이 호투할 때마다 중계석과 팬덤에서 가장 먼저 나오는 말은 거의 공식처럼 정해져 있다. <strong>"역시 리그 최고 포수 양의지의 리드 덕분"</strong>이라는 평가다. 2026년 곽빈이 27경기 161이닝, 평균자책점 <strong>2.24</strong>, FIP <strong>2.68</strong>, WAR <strong>6.59</strong>, K-BB% <strong>24.3%</strong>로 외국인 에이스들까지 모두 제치고 리그 최강 선발로 우뚝 섰을 때도 비슷한 시선이 뒤따랐다.</p>
+
+  <p>그런데 2026년 두산의 선발 라인업과 곽빈의 2,664구 3D 투구 트래킹을 직접 매칭해 열어보면, 첫 줄부터 상식이 뒤집힌다. 2023년부터 2025년까지 매년 13경기에서 20경기씩 곽빈의 공을 받았던 <strong>양의지가 2026년 곽빈 등판에 선발 포수로 앉은 경기는 단 5경기(118타석)</strong>뿐이었다. 김기연이 4경기(97타석)를 받았고, 나머지 <strong>18경기(67%, 1,785구 · 432타석)</strong>를 전담한 포수는 신예 <strong>윤준호</strong>였다.</p>
+
+  <p>더 눈에 띄는 건 겉보기 성적 차이다. 2026년 곽빈의 선발 포수별 타석 피wOBA를 단순 집계하면 <strong>윤준호 .235 (RV/100 -1.90)</strong>, <strong>양의지 .283 (-0.93)</strong>, <strong>김기연 .318 (-0.14)</strong>으로 벌어진다. 표면 숫자만 놓고 보면 "레전드 양의지가 아니라 신예 윤준호가 곽빈을 리그 1위 선발로 만들었다"는 자극적인 제목을 뽑기 딱 좋은 결과다.</p>
+
+  <p>하지만 데이터 분석이 단순 요약표와 갈라지는 지점은 바로 여기서 시작된다. <strong>"정말 윤준호라는 포수의 리드 때문에 피wOBA가 48포인트나 내려간 것일까, 아니면 그 뒤에 숨은 교란 변수와 더 본질적인 볼배합의 물리 법칙이 있는 것일까?"</strong> 2026년 KBO 정규시즌 전체 <strong>221,606구(56,730타석)</strong>의 실측 카운트 기대득점(Run Value)과 곽빈 2,664구의 3D 궤적·1차 마르코프 전이(Markov Transition)를 끝까지 추적해 보니, TV 중계나 스탯티즈 기본 표에서는 결코 보이지 않는 두 층위의 진실이 드러났다.</p>
+
+  <h2>1. '윤준호 효과'는 착시였다: 시기 교란을 통제하자 드러난 진짜 변수</h2>
+
+  <p>포수별 성적을 비교할 때 가장 먼저 점검해야 할 교란 변수(Confounder)는 <strong>등판 시기의 편중</strong>이다. 2026년 곽빈의 27경기를 날짜순으로 배열하자 결정적인 구조가 포착됐다. <strong>전반기(3월 29일–6월 20일 · 14경기)</strong>에는 양의지 5경기, 김기연 4경기, 윤준호 5경기가 고르게 번갈아 마스크를 썼지만, <strong>후반기(6월 26일–10월 6일 · 13경기)</strong>에는 마지막 13경기 연속을 윤준호 혼자 전담했다.</p>
+
+  <p>세 포수가 같은 조건에서 맞붙은 <strong>전반기 14경기만 따로 떼어 비교</strong>하면 그림이 완전히 달라진다. 전반기 양의지 배터리(5경기 · 118타석)의 피wOBA는 <strong>.283(RV/100 -0.93)</strong>, 전반기 윤준호 배터리(5경기 · 123타석)의 피wOBA는 <strong>.286(RV/100 -0.84)</strong>이었다. 두 그룹의 타석 피wOBA 차이는 Welch t-검정 <code>p = 0.9555</code>로 통계적으로 사실상 0에 가까웠다. 오히려 세부 내용을 들여다보면 전반기 윤준호 배터리에서 곽빈은 <strong>볼넷률 12.2% · 삼진율 24.4%</strong>로, 양의지 배터리(볼넷률 5.1% · 삼진율 32.2%)보다 제구가 훨씬 흔들렸다.</p>
+
+  <div class="callout">
+    <div class="callout-title">다변량 회귀 통제(OLS) 결과 — '포수 이름표 효과'는 통계적으로 소멸한다</div>
+    <p>타자 좌우 타석·홈/원정·후반기 더미(<code>is_2H</code>)를 함께 통제한 OLS 모형에서, 단순 합산 시 <code>-0.048 (p=0.313)</code>이던 '양의지 대비 윤준호 효과' 계수는 <strong><code>+0.019 (p=0.758)</code></strong>로 부호마저 반전되며 완전히 사라졌다. 2026년 곽빈의 대도약을 설명한 진짜 본체는 포수 이름표가 아니라 <strong>윤준호 배터리 내부에서 일어난 전반기 → 후반기의 제구·볼배합 전환</strong>이었다.</p>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>배터리 구간</th>
+          <th class="num">등판</th>
+          <th class="num">타석</th>
+          <th class="num">피wOBA</th>
+          <th class="num">RV/100</th>
+          <th class="num">K%</th>
+          <th class="num">BB%</th>
+          <th class="num">엔트로피</th>
+          <th class="num">포심</th>
+          <th class="num">커터</th>
+          <th class="num">슬라이더</th>
+          <th class="num">커브</th>
+          <th class="num">체인지업</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>전체 양의지</td><td class="num">5G</td><td class="num">118</td><td class="num">.283</td><td class="num">-0.93</td><td class="num">32.2%</td><td class="num">5.1%</td><td class="num">2.067b</td><td class="num">37.1%</td><td class="num">29.9%</td><td class="num">6.8%</td><td class="num">17.1%</td><td class="num">9.2%</td></tr>
+        <tr><td>전체 김기연</td><td class="num">4G</td><td class="num">97</td><td class="num">.318</td><td class="num">-0.14</td><td class="num">27.8%</td><td class="num">5.2%</td><td class="num">2.163b</td><td class="num">39.0%</td><td class="num">19.0%</td><td class="num">17.3%</td><td class="num">10.2%</td><td class="num">14.4%</td></tr>
+        <tr><td>전체 윤준호 (단순 합산)</td><td class="num">18G</td><td class="num">432</td><td class="num">.235</td><td class="num">-1.90</td><td class="num">30.6%</td><td class="num">6.5%</td><td class="num">2.078b</td><td class="num">45.7%</td><td class="num">13.9%</td><td class="num">15.2%</td><td class="num">12.3%</td><td class="num">12.8%</td></tr>
+        <tr class="highlight-red"><td>전반기 윤준호 (3/29–6/20)</td><td class="num">5G</td><td class="num">123</td><td class="num">.286</td><td class="num">-0.84</td><td class="num">24.4%</td><td class="num">12.2%</td><td class="num">1.974b</td><td class="num">50.4%</td><td class="num">11.0%</td><td class="num">17.4%</td><td class="num">10.2%</td><td class="num">11.0%</td></tr>
+        <tr class="highlight-teal"><td>후반기 윤준호 (6/26–10/6)</td><td class="num">13G</td><td class="num">309</td><td class="num">.215</td><td class="num">-2.32</td><td class="num">33.0%</td><td class="num">4.2%</td><td class="num">2.110b</td><td class="num">43.9%</td><td class="num">15.1%</td><td class="num">14.4%</td><td class="num">13.1%</td><td class="num">13.5%</td></tr>
+        <tr><td><strong>2026 곽빈 전체</strong></td><td class="num"><strong>27G</strong></td><td class="num"><strong>647</strong></td><td class="num"><strong>.256</strong></td><td class="num"><strong>-1.46</strong></td><td class="num"><strong>30.4%</strong></td><td class="num"><strong>6.0%</strong></td><td class="num"><strong>2.115b</strong></td><td class="num"><strong>43.2%</strong></td><td class="num"><strong>17.5%</strong></td><td class="num"><strong>14.1%</strong></td><td class="num"><strong>12.8%</strong></td><td class="num"><strong>12.4%</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>같은 윤준호가 마스크를 썼는데도 6월 26일을 기점으로 곽빈의 성적은 <strong>피wOBA .286 → .215</strong>, <strong>RV/100 -0.84 → -2.32</strong>, <strong>삼진율 24.4% → 33.0%</strong>, <strong>볼넷률 12.2% → 4.2% (Fisher 정확검정 p = 0.0042)</strong>로 완전히 다른 투수가 되었다. 주목할 점은 <strong>포심 평균 구속이 전반기 윤준호(153.65 km/h)와 후반기 윤준호(153.96 km/h) 사이에 단 0.31 km/h 차이밖에 없었다</strong>는 사실이다.</p>
+
+  <p>구속이 그대로인데 왜 6월 말 이후 압도적인 지배력이 터졌을까? 구종 배합 지문(Fingerprint)에 첫 번째 단서가 있다. 전반기 윤준호 배터리는 <strong>포심 50.4% 직진 패턴</strong>에 쏠리며 볼배합 예측 불가능성을 뜻하는 <strong>섀넌 엔트로피(Shannon Entropy)가 1.974 bits로 네 구간 중 최저</strong>였다. 반면 후반기 윤준호 배터리는 포심 비중을 <strong>43.9%로 6.5%p 낮추고</strong> 커터(15.1%)·슬라이더(14.4%)·커브(13.1%)·체인지업(13.5%) 네 변화구를 13–15%대로 고르게 펼치며 엔트로피를 <strong>2.110 bits</strong>까지 끌어올렸다.</p>
+
+  <figure class="chart">
+    <img src="charts/fig1_catcher_confounding_timeline.png" alt="FIG 01. 시기 교란 통제와 배터리별 볼배합 지문">
+    <figcaption><strong>FIG 01.</strong> 단순 합산에서는 윤준호(.235)가 양의지(.283)를 크게 앞서는 것처럼 보이지만, 세 포수가 함께 뛴 전반기만 통제하면 둘의 차이는 사라진다(p=0.956). 진짜 변화는 후반기 윤준호 배터리(13경기)에서 일어난 볼넷률 급락(12.2%→4.2%, p=0.004)과 5구종 균형 배합(엔트로피 2.11 bits)이었다.</figcaption>
+  </figure>
+
+  <h2>2. 2,664구 마르코프 전이와 150ms 3D 터널링: 19대 시퀀스 전수 해부</h2>
+
+  <p>현대 투구 데이터 분석에서 구종 하나의 단독 가치보다 더 정밀한 신호는 <strong>연속된 두 공의 상호작용(Pitch Sequencing)</strong>에서 나온다. 타자는 투수가 공을 손에서 놓은 뒤 홈플레이트에 도달하기 약 <strong>150밀리초 전(홈플레이트 앞 23.8 ft 지점)</strong>에 스윙 여부와 궤적을 최종 결정한다. 직전 투구와 다음 투구가 이 150ms 의사결정 지점에서는 최대한 좁게 겹쳤다가(<strong>터널 거리 최소화</strong>), 홈플레이트까지의 마지막 150ms 동안 최대한 멀리 갈라질수록(<strong>최종 분리 거리 최대화</strong>) 타자의 뇌는 속는다.</p>
+
+  <p>2026년 곽빈의 2,664구 가운데 직전 투구가 존재하는 2,015구 전체에 대해 2026 KBO 221,606구 실측 기대득점(RV/100, 음수일수록 투수 유리)과 3D 운동학 기반 <strong>150ms 터널 거리 · 홈플레이트 분리 거리 · 분리 배율(Separation-to-Tunnel Ratio)</strong>을 계산했다. 35구 이상 던진 주요 19개 시퀀스를 줄 세우자, 곽빈의 무기고 안에서 <strong>압도적 1위 황금 터널</strong>과 <strong>압도적 19위 함정 시퀀스</strong>가 극명하게 갈렸다.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th class="num">순위</th>
+          <th>2구 시퀀스 (직전 → 현재)</th>
+          <th class="num">투구 수</th>
+          <th class="num">RV/100</th>
+          <th class="num">누적 RV</th>
+          <th class="num">헛스윙률</th>
+          <th class="num">CSW%</th>
+          <th class="num">BIP 피안타</th>
+          <th class="num">속도차(Δv)</th>
+          <th class="num">150ms 터널</th>
+          <th class="num">홈 분리</th>
+          <th class="num">분리 배율</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="highlight-teal"><td class="num">1위</td><td>커터 → 체인지업</td><td class="num">46</td><td class="num">-4.98</td><td class="num">-2.29</td><td class="num">44.8%</td><td class="num">41.3%</td><td class="num">16.7%</td><td class="num">-12.5 km/h</td><td class="num">23.1 cm</td><td class="num">49.3 cm</td><td class="num">2.13배</td></tr>
+        <tr class="highlight-teal"><td class="num">2위</td><td>슬라이더 → 포심</td><td class="num">127</td><td class="num">-4.54</td><td class="num">-5.77</td><td class="num">23.5%</td><td class="num">22.0%</td><td class="num">20.0%</td><td class="num">+16.0 km/h</td><td class="num">26.7 cm</td><td class="num">54.1 cm</td><td class="num">2.02배</td></tr>
+        <tr><td class="num">3위</td><td>체인지업 → 체인지업</td><td class="num">77</td><td class="num">-3.78</td><td class="num">-2.88</td><td class="num">44.9%</td><td class="num">33.8%</td><td class="num">25.0%</td><td class="num">+0.7 km/h</td><td class="num">28.8 cm</td><td class="num">49.5 cm</td><td class="num">1.72배</td></tr>
+        <tr><td class="num">4위</td><td>포심 → 포심</td><td class="num">379</td><td class="num">-3.31</td><td class="num">-12.54</td><td class="num">23.3%</td><td class="num">25.1%</td><td class="num">23.4%</td><td class="num">+0.4 km/h</td><td class="num">23.8 cm</td><td class="num">41.8 cm</td><td class="num">1.76배</td></tr>
+        <tr><td class="num">5위</td><td>포심 → 체인지업</td><td class="num">105</td><td class="num">-2.93</td><td class="num">-3.07</td><td class="num">32.7%</td><td class="num">22.9%</td><td class="num">18.8%</td><td class="num">-18.5 km/h</td><td class="num">28.4 cm</td><td class="num">55.5 cm</td><td class="num">1.95배</td></tr>
+        <tr class="highlight-blue"><td class="num">7위</td><td>커브 → 포심</td><td class="num">117</td><td class="num">-2.32</td><td class="num">-2.71</td><td class="num">34.7%</td><td class="num">30.8%</td><td class="num">31.2%</td><td class="num">+30.7 km/h</td><td class="num">31.1 cm</td><td class="num">62.0 cm</td><td class="num">1.99배</td></tr>
+        <tr><td class="num">8위</td><td>커터 → 커터</td><td class="num">122</td><td class="num">-2.26</td><td class="num">-2.76</td><td class="num">26.0%</td><td class="num">34.4%</td><td class="num">32.1%</td><td class="num">+0.3 km/h</td><td class="num">28.2 cm</td><td class="num">49.1 cm</td><td class="num">1.74배</td></tr>
+        <tr><td class="num">17위</td><td>포심 → 커브</td><td class="num">121</td><td class="num">+0.52</td><td class="num">+0.63</td><td class="num">38.6%</td><td class="num">28.1%</td><td class="num">60.0%</td><td class="num">-30.1 km/h</td><td class="num">34.5 cm</td><td class="num">57.1 cm</td><td class="num">1.65배</td></tr>
+        <tr class="highlight-red"><td class="num">19위</td><td>커터 → 포심 (함정)</td><td class="num">122</td><td class="num">+2.82</td><td class="num">+3.44</td><td class="num">13.4%</td><td class="num">23.0%</td><td class="num">46.4%</td><td class="num">+6.4 km/h</td><td class="num">25.5 cm</td><td class="num">45.1 cm</td><td class="num">1.77배</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <ul>
+    <li><strong>1위 황금 터널 — <code>커터 → 체인지업</code> (RV/100 -4.98)</strong>: 46구 중 44구가 좌타자 상대로 던져졌으며, 좌타자 기준 <strong>헛스윙률 46.4% · CSW% 43.2% · RV/100 -5.20</strong>을 기록했다. 150ms 의사결정 시점에서 <strong>23.1 cm(19개 조합 중 최소)</strong>로 겹친 뒤 홈플레이트에서 <strong>49.3 cm</strong>로 반대 분기하며 <strong>분리 배율 2.13배(압도적 1위)</strong>를 만든다. 후반기 윤준호 배터리(13경기)에서 이 시퀀스 구사 빈도가 26구로 전반기(4구) 대비 경기당 <strong>2.5배</strong> 늘어났다.</li>
+    <li><strong>2위 우타자 킬러 — <code>슬라이더 → 포심</code> (RV/100 -4.54 · 누적 -5.77실점)</strong>: 127구 중 113구가 우타자에게 들어갔고, 우타자 상대 <strong>RV/100 -5.38 · 인플레이 피안타율 17.9% · 피홈런 0개</strong>. 분리 배율 <strong>2.02배</strong>에 +16.0 km/h 속도 점프가 결합했다.</li>
+    <li><strong>19위 꼴찌 함정 — <code>커터 → 포심</code> (RV/100 +2.82 · 누적 +3.44실점)</strong>: KBO에서 가장 빠른 154 km/h 포심을 던졌는데도 직전 공이 커터라는 이유만으로 19개 조합 중 유일하게 +2.8점대 대형 실점 유발 구간으로 추락했다.</li>
+  </ul>
+
+  <figure class="chart">
+    <img src="charts/fig2_markov_sequence_matrix_3d.png" alt="FIG 02. 19대 시퀀스 RV/100 및 150ms 3D 터널링 지도">
+    <figcaption><strong>FIG 02.</strong> 좌측은 35구 이상 던진 19개 2구 시퀀스의 실측 RV/100 순위, 우측은 150ms 의사결정 시점 터널 거리(가로)와 홈플레이트 분리 거리(세로) 지도다. <code>커터→체인지업</code>(2.13배)과 <code>슬라이더→포심</code>(2.02배)이 이상적 2.0배 선 위에 자리한 반면, <code>커터→포심</code>은 19개 조합 중 꼴찌(+2.82)에 떨어졌다.</figcaption>
+  </figure>
+
+  <h2>3. 똑같은 154 km/h 포심인데 '커터 뒤'에서만 무너지는 이유 — KBO 56,661구 교차검증</h2>
+
+  <p>곽빈의 포심 840구(선행 구종이 있는 모든 포심)만 떼어 비교해 보면 이 역설이 우연이 아니라는 사실이 더 선명해진다. 평균 구속은 다섯 경우 모두 <strong>153.8–154.2 km/h</strong>로 0.4 km/h 이내에서 똑같지만, 직전 공 하나에 따라 헛스윙률은 <strong>34.7%에서 13.4%로 2.6배 폭락</strong>하고 인플레이 피안타율은 <strong>20.0%에서 46.4%로 두 배 이상 치솟는다.</strong></p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>직전 구종 → 포심</th>
+          <th class="num">곽빈 n</th>
+          <th class="num">곽빈 구속</th>
+          <th class="num">Δv</th>
+          <th class="num">곽빈 헛스윙</th>
+          <th class="num">곽빈 피안타</th>
+          <th class="num">곽빈 RV/100</th>
+          <th class="num">피홈런</th>
+          <th class="num">KBO 전체(n)</th>
+          <th class="num">KBO 구속</th>
+          <th class="num">KBO 헛스윙</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="highlight-blue"><td>커브 → 포심</td><td class="num">117</td><td class="num">154.1 km/h</td><td class="num">+30.7</td><td class="num">34.7%</td><td class="num">31.2%</td><td class="num">-2.32</td><td class="num">1</td><td class="num">4,983구</td><td class="num">146.5 km/h</td><td class="num">16.22%</td></tr>
+        <tr class="highlight-teal"><td>슬라이더 → 포심</td><td class="num">127</td><td class="num">154.0 km/h</td><td class="num">+16.0</td><td class="num">23.5%</td><td class="num">20.0%</td><td class="num">-4.54</td><td class="num">0</td><td class="num">11,564구</td><td class="num">146.6 km/h</td><td class="num">14.97%</td></tr>
+        <tr><td>포심 → 포심</td><td class="num">379</td><td class="num">154.2 km/h</td><td class="num">+0.4</td><td class="num">23.3%</td><td class="num">23.4%</td><td class="num">-3.31</td><td class="num">3</td><td class="num">32,273구</td><td class="num">146.6 km/h</td><td class="num">14.87%</td></tr>
+        <tr><td>체인지업 → 포심</td><td class="num">95</td><td class="num">154.0 km/h</td><td class="num">+18.8</td><td class="num">19.0%</td><td class="num">38.5%</td><td class="num">-0.70</td><td class="num">0</td><td class="num">4,919구</td><td class="num">145.5 km/h</td><td class="num">14.25%</td></tr>
+        <tr class="highlight-red"><td>커터 → 포심</td><td class="num">122</td><td class="num">153.8 km/h</td><td class="num">+6.4</td><td class="num">13.4%</td><td class="num">46.4%</td><td class="num">+2.82</td><td class="num">2</td><td class="num">2,922구</td><td class="num">147.5 km/h</td><td class="num">13.91%</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout warn">
+    <div class="callout-title">통계 검정 및 2026 KBO 56,661구 보편 법칙 검증</div>
+    <p>곽빈의 <code>커터 → 포심</code>은 <code>커브 → 포심</code> 대비 헛스윙률 격차 <strong><code>p = 0.0036</code></strong>(Fisher 정확검정), 나머지 모든 포심 대비 인플레이 피안타율 격차(46.4% vs 25.2%) <strong><code>p = 0.0370</code></strong>, RV/100 격차(+2.82 vs -3.02, 차이 +5.84) 10,000회 순열검정 <strong><code>p = 0.0057</code></strong>을 기록했다. 심지어 <strong>2026 KBO 전체 56,661구 교차검증에서도 <code>커터 → 포심</code>(2,922구)은 평균 구속이 가장 빠른데(147.45 km/h) 헛스윙률은 리그 꼴찌(13.91%, p = 0.0493)</strong>였다.</p>
+  </div>
+
+  <p>원리는 물리학적으로 명쾌하다. <code>123 km/h</code> 커브 직후 <code>+30.7 km/h</code> 속도 충격과 함께 높은 존(<code>평균 3.17 ft</code>)으로 들어오는 포심은 타자의 시간 창을 완전히 찢어놓는다(좌타자 상대 <code>커브 → 포심</code> RV/100 <strong>-6.22 · 헛스윙 37.5% · BIP 피안타 12.5%</strong>). 반대로 <code>148 km/h</code> 커터는 속도차가 단 <code>+6.4 km/h</code>에 불과해 타자의 배트 스피드를 포심 바로 옆에 미리 예열(<strong>Timing Priming</strong>)해 준다.</p>
+
+  <p>여기에 곽빈 특유의 <strong>높이 함정</strong>까지 겹쳤다. 곽빈의 <code>커터 → 포심</code>은 평균 높이가 <code>2.96 ft</code>로 커브 뒤보다 <strong>6.4 cm 낮았고</strong>, 중하단(<code>&lt; 3.15 ft</code>, 77구)에서는 <strong>헛스윙률이 8.0%</strong>까지 추락했다(하이존 <code>≥ 3.15 ft</code> 45구에서는 29.4%로 3.7배 반등). 2026년 곽빈이 허용한 11개 피홈런 중 2개(6월 9일 손성빈, 7월 8일 전의산 <strong>156 km/h</strong> 포심 피홈런)가 바로 이 중하단 <code>커터 → 포심</code>에서 터졌다.</p>
+
+  <figure class="chart">
+    <img src="charts/fig3_same_fastball_paradox.png" alt="FIG 03. 똑같은 154 km/h 포심의 두 얼굴과 KBO 교차검증">
+    <figcaption><strong>FIG 03.</strong> A는 곽빈의 154 km/h 포심을 직전 구종별로 분해한 성적, B는 2026 KBO 전체 56,661구에서의 보편적 '커터→포심 타이밍 프리밍' 검증, C는 곽빈 커터→포심 내부의 높이(8.0% vs 29.4%)와 좌타자(9.8% vs 체인지업 46.4%) 분해다.</figcaption>
+  </figure>
+
+  <h2>4. 후반기 무적 배터리에도 남은 56구의 함정 — 2027 '공짜 3–6실점 절감' 처방전</h2>
+
+  <p>이제 1장과 2–3장이 하나의 결론으로 맞물린다. 후반기 윤준호–곽빈 배터리는 13경기 피wOBA .215 · RV/100 -2.32로 리그를 지배했지만, 시퀀스 로그를 열어보면 <strong>후반기 무적 배터리조차 커터 다음 공으로 여전히 함정 시퀀스 <code>커터 → 포심</code>을 56구(전체 122구의 46%)나 던지고 있었다.</strong> 시즌 전체로도 곽빈이 커터 직후 가장 많이 고른 후속구가 최악 효율의 포심(<strong>122구 · 35.7%</strong>)이었고, 전체 1위 황금 터널인 <code>커터 → 체인지업</code>은 단 46구(13.5%)에 불과했다.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>커터 직후 후속구</th>
+          <th class="num">2026 투구 수</th>
+          <th class="num">후속 비중</th>
+          <th class="num">2026 관측 RV/100</th>
+          <th class="num">경험적 베이즈(EB) RV/100</th>
+          <th class="num">헛스윙률</th>
+          <th class="num">CSW%</th>
+          <th class="num">150ms 터널</th>
+          <th class="num">홈 분리</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="highlight-teal"><td>커터 → 체인지업 (최강)</td><td class="num">46구</td><td class="num">13.5%</td><td class="num">-4.98</td><td class="num">-2.57</td><td class="num">44.8%</td><td class="num">41.3%</td><td class="num">23.1 cm</td><td class="num">49.3 cm</td></tr>
+        <tr><td>커터 → 커터</td><td class="num">122구</td><td class="num">35.7%</td><td class="num">-2.26</td><td class="num">-1.90</td><td class="num">26.0%</td><td class="num">34.4%</td><td class="num">28.2 cm</td><td class="num">49.1 cm</td></tr>
+        <tr><td>커터 → 커브</td><td class="num">44구</td><td class="num">12.9%</td><td class="num">-1.74</td><td class="num">-1.55</td><td class="num">41.2%</td><td class="num">27.3%</td><td class="num">34.2 cm</td><td class="num">51.5 cm</td></tr>
+        <tr><td>커터 → 슬라이더</td><td class="num">8구</td><td class="num">2.3%</td><td class="num">+2.09</td><td class="num">-1.20</td><td class="num">0.0%</td><td class="num">12.5%</td><td class="num">35.0 cm</td><td class="num">67.8 cm</td></tr>
+        <tr class="highlight-red"><td>커터 → 포심 (최악 함정)</td><td class="num">122구</td><td class="num">35.7%</td><td class="num">+2.82</td><td class="num">+0.89</td><td class="num">13.4%</td><td class="num">23.0%</td><td class="num">25.5 cm</td><td class="num">45.1 cm</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>2027년 두산 배터리가 구속을 1 km/h도 더 올리지 않고, <strong><code>커터 → 포심</code> 122구 중 80%(98구)만 고효율 대안(체인지업 45% · 커터 연속 30% · 커브 25%)으로 재배분</strong>하는 반사실적 시뮬레이션을 돌렸다. 소표본 과대추정을 엄격히 통제하기 위해 사전 표본 <code>N₀ = 100</code>(곽빈 시즌 평균 RV/100 -1.46)으로 수축한 <strong>경험적 베이즈(Empirical-Bayes Shrinkage) 보수 추정치</strong>를 함께 산출한 결과, 보수 기준 <strong>시즌 -2.94실점(ERA -0.16, 2.24 → 2.08)</strong>, 관측 실측치 기준 <strong>시즌 -6.05실점(ERA -0.34, 2.24 → 1.90)</strong>의 공짜 업그레이드가 계산됐다.</p>
+
+  <figure class="chart">
+    <img src="charts/fig4_2027_battery_prescription_sim.png" alt="FIG 04. 커터 후속구 미스매치와 2027 반사실적 시뮬레이션">
+    <figcaption><strong>FIG 04.</strong> 좌측은 커터 후속구별 관측 RV/100과 경험적 베이즈(N₀=100) 보수 추정치 비교, 우측은 커터→포심 122구 중 80%(98구) 재배분 시 기대 평균자책점 하락 폭 시뮬레이션이다.</figcaption>
+  </figure>
+
+  <div class="decision-grid">
+    <div class="decision-card">
+      <div class="decision-badge">처방 01 · vs 좌타자</div>
+      <h4>커터 → 포심(96구 · 헛스윙 9.8%) 금지</h4>
+      <p>커터로 좌타자 타이밍을 148 km/h에 묶었다면 다음 공은 150ms 23.1cm 터널에서 반대 분기하는 <strong>체인지업(RV -5.20 · 헛스윙 46.4%)</strong>·커터 연속(-2.51)·커브(-2.84)로 꺾어야 한다. 좌타자 포심 셋업은 <strong>커브 → 포심(-6.22)</strong>이 정석이다.</p>
+    </div>
+    <div class="decision-card">
+      <div class="decision-badge navy">처방 02 · vs 우타자</div>
+      <h4>포심 셋업은 슬라이더 → 포심 중심</h4>
+      <p>우타자 상대 <code>커터 → 포심</code>은 26구 동안 인플레이 피안타율 66.7% · RV +6.31로 가장 취약했다. 반면 <strong><code>슬라이더 → 포심</code>(113구)</strong>은 RV -5.38 · 피안타율 17.9% · 피홈런 0개로 완벽한 우타자 공략 공식이다.</p>
+    </div>
+    <div class="decision-card">
+      <div class="decision-badge red">처방 03 · 불가피 카운트</div>
+      <h4>중하단(&lt;3.15ft) 금지, 하이존 한정</h4>
+      <p>2-0·3-1 카운트 등 불가피하게 커터 뒤에 포심을 던져야 할 때는 헛스윙률이 8.0%로 추락하는 중하단 코스를 완전히 배제하고, 헛스윙률이 29.4%로 3.7배 반등하는 <strong>스트라이크존 상단 하이존(≥3.15 ft)</strong>으로만 제한해야 한다.</p>
+    </div>
+  </div>
+
+  <p>진짜 데이터 분석의 가치는 전광판과 스탯티즈 기본 표만 봐도 누구나 아는 사실(구속 상승, 승운 부족, 포수별 단순 평균)을 그럴듯하게 반복하는 데 있지 않다. <strong>'윤준호 효과'라는 매력적인 착시를 시기 교란 통제로 걷어내고, 이미 리그 1위가 된 투수의 2,664구 3D 궤적 안에서조차 다음 시즌 공짜로 아낄 수 있는 3–6실점의 시퀀스 함정을 찾아내는 것</strong>—그것이 2026년 곽빈의 데이터가 2027년 두산 베어스에게 건네는 가장 실질적인 선물이다.</p>
+
+  <div class="methodology">
+    <h3>방법론 및 한계 (Methodology &amp; Limitations)</h3>
+    <p><strong>1) 데이터 범위 및 실측 Run Value:</strong> 2026 KBO 정규시즌 221,606구(유효 타석 56,730타석, 리그 평균 wOBA .325)와 곽빈 27경기 2,664구(647타석) 및 Statiz 선발 라인업을 결합했다. 12개 볼카운트 상태별 실측 기대 wOBA 전이 차이를 KBO wOBA 스케일(1.15)로 환산해 투구당 기대 실점 변화(RV/100)를 산출했다.</p>
+    <p><strong>2) 3D 터널링 및 통계 검정:</strong> 릴리스 좌표(<code>release_pos_x/y/z</code>), 초기 속도(<code>v0</code>), 가속도(<code>a</code>)의 2차 운동방정식으로 타자 의사결정 시점(<code>y=23.8 ft</code>)과 홈플레이트 앞면(<code>y=1.417 ft</code>)의 3D 거리를 직전 투구와 비교했다. 가설 검정에는 Fisher 정확검정, Welch t-검정, 다변량 OLS 및 10,000회 순열검정을 적용했다.</p>
+    <p><strong>3) 한계 및 보수 보정:</strong> 포수 구분은 선발 포수 기준이며, KBO 공개 트래킹에 타구 속도(EV)·발사각(LA)이 부재해 인플레이 피안타율과 실측 RV/100을 활용했다. 2027 시뮬레이션에서는 소표본 회귀 위험을 반영해 사전 표본 <code>N₀=100</code> 경험적 베이즈 수축 추정치를 관측치와 반드시 병기했다.</p>
+  </div>
+
+  <footer>
+    <div>KU-SDA Magazine · Baseball Analytics · 허창민</div>
+    <div>첨부 데이터: csv1–4 (CMS 아카이브) · 재현 스크립트 포함</div>
+  </footer>
+</article>
+
+</body>
+</html>
